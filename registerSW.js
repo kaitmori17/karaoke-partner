@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/karaoke-partner/sw.js', { scope: '/karaoke-partner/' })})}
